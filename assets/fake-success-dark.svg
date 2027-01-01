@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 336 324" width="336" height="324">
+  <title>Reconstruction of an attack, 24 September 2026</title>
+  <!-- Redrawn from the two Terminal screenshots in https://isc.sans.edu/diary/33368. The pasted line is cut short on purpose, so there is nothing here to run. -->
+  <style>
+    /* The light and dark files differ only in these two lines. */
+    .card { fill: #0d1117 } .strip { fill: #151b23 } .pasted { fill: #2a313c } .line { stroke: #3d444d } .tick { stroke: #3fb950 }
+    text { fill: #f0f6fc } .quiet { fill: #9198a1 } .good { fill: #3fb950 } .bad { fill: #f85149 }
+
+    text { font: 14px ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; white-space: pre }
+    .say { font: 14px -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif }
+    .strong { font-weight: 600 } .large { font-size: 17px } .small { font-size: 12px }
+  </style>
+
+  <rect class="card line" x=".5" y=".5" width="335" height="323" rx="9.5"/>
+  <path class="strip" d="M1 34V10a9 9 0 0 1 9-9h316a9 9 0 0 1 9 9v24z"/>
+  <path class="line" d="M1 34.5h334M1 121.5h334M1 219.5h334"/>
+  <circle cx="19" cy="17.5" r="5.5" fill="#ff5f57"/><circle cx="37" cy="17.5" r="5.5" fill="#febc2e"/><circle cx="55" cy="17.5" r="5.5" fill="#28c840"/>
+  <text class="say strong bad" x="76" y="22.5">Reconstruction of an attack</text>
+
+  <!-- The pasted text is highlighted in the first screenshot too. -->
+  <path class="pasted" d="M32.8 45h285.6v43H116.8v21H16V67h16.8z"/>
+  <text x="16" y="61" textLength="302.4">% echo 'I am not a robot - reCAPTCHA</text>
+  <text x="16" y="82" textLength="302.4"> Verification ID: 576126' &amp;&amp; echo 'Z</text>
+  <text x="16" y="103" textLength="100.8">Xhwb3J0IFNS…</text>
+  <text class="say strong bad" x="130" y="103">← pasted</text>
+
+  <text class="say quiet" x="16" y="144">It wiped the window, then printed:</text>
+  <path class="tick" d="M33.5 165.5l3 3.2 5-7" fill="none" stroke-width="1.7"/>
+  <text class="good" x="49.6" y="170" textLength="193.2">Verification successful</text>
+  <text class="say strong bad" x="256" y="170">← fake</text>
+  <text x="16" y="202">%</text>
+  <rect class="quiet" x="32.8" y="190" width="8.4" height="16"/>
+
+  <text class="say strong large" x="16" y="247">Don’t paste that.</text>
+  <text class="say" x="16" y="269">One line from a fake “I’m not a robot”</text>
+  <text class="say" x="16" y="288">check put malware on the Mac.</text>
+  <text class="say small quiet" x="16" y="306">Recorded by SANS ISC on 24 September 2026</text>
+</svg>
